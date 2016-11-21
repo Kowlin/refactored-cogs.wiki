@@ -3,7 +3,7 @@
 ***
 Cogs
 - Antilink
-- Buyrole
+- [Buyrole](https://github.com/Kowlin/refactored-cogs/wiki/Buyrole)
 - Google
 - Massmove
 - Punish
