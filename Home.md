@@ -4,7 +4,7 @@ Welcome to the wiki for Refactored-Cogs. This wiki will answer most questions re
 ***
 Cogs:
 - Antilink
-- Buyrole
+- [Buyrole](https://github.com/Kowlin/refactored-cogs/wiki/Buyrole)
 - Google
 - Massmove
 - Punish
